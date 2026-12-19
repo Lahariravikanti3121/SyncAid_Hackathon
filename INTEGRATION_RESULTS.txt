@@ -1,0 +1,29 @@
+PASS private directory isolation
+PASS invalid room
+PASS private code denied
+PASS outsider snapshot denied
+PASS role escalation denied
+PASS waiting room protected
+PASS stream update including request round trip 362 ms
+PASS host permission
+PASS partial proposal and retry
+PASS stale proposal
+PASS two suppliers
+PASS concurrent reservations
+PASS reserved is not delivered
+PASS exclusive claim 1
+PASS no early receipt
+PASS only recipient
+PASS exclusive claim 2
+PASS no early receipt
+PASS only recipient
+PASS late join and no duplicate credit
+PASS open dispute freezes handoff
+PASS pending return
+PASS verified return
+PASS closed room immutable
+PASS stream reconnect to closed summary
+PASS public discovery
+PASS moderation hides activity
+PASS membership approval
+PASS revocation blocks membership
